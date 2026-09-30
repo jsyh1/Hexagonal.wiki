@@ -1,7 +1,9 @@
 Abrir la imagen en otra ventana para mayor legibilidad
 
 ## Diagrama de clases
-<img width="943" height="538" alt="659485879-5287f4fa-45a4-4b37-acf8-29b110c54ae4 drawio" src="https://github.com/user-attachments/assets/53c6191f-c8af-4047-9f47-776453d8016a" />
+<img width="943" height="538" alt="Diagrama sin título drawio (1)" src="https://github.com/user-attachments/assets/8bfdffc6-7d0e-443a-8e8d-22e867a0c292" />
+
+
 
 
 ## Diagrama de Arquitectura
