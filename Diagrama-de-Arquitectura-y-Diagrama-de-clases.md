@@ -1,10 +1,7 @@
 Abrir la imagen en otra ventana para mayor legibilidad
 
 ## Diagrama de clases
-<img width="943" height="538" alt="Diagrama sin título drawio (1)" src="https://github.com/user-attachments/assets/8bfdffc6-7d0e-443a-8e8d-22e867a0c292" />
-
-<img width="489" height="547" alt="Diagrama sin título drawio (4)" src="https://github.com/user-attachments/assets/1084c852-32de-4693-8b13-3e7d17e2d714" />
-
+<img width="1503" height="943" alt="drone_weather_chain drawio" src="https://github.com/user-attachments/assets/8b9f90ff-b1b4-47e2-b8ae-0203497eaaba" />
 
 
 
