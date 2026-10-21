@@ -3,8 +3,6 @@ Abrir la imagen en otra ventana para mayor legibilidad
 ## Diagrama de clases
 <img width="1000" height="900" alt="drone_weather_chain drawio" src="https://github.com/user-attachments/assets/8b9f90ff-b1b4-47e2-b8ae-0203497eaaba" />
 
-
-
 ## Diagrama de Arquitectura
 
 
