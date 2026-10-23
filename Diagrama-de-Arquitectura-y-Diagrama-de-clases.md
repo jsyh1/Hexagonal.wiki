@@ -5,5 +5,4 @@ Abrir la imagen en otra ventana para mayor legibilidad
 
 ## Diagrama de Arquitectura
 
-
-<img width="900" height="450" alt="Drones_ Arquitectura Hexagonal con Singleton en BD" src="https://github.com/user-attachments/assets/c710b1d8-b671-4680-9ce9-d5612f1b4ff7" />
+<img width="1000" height="1985" alt="Drones_ Arquitectura Hexagonal (con clima)" src="https://github.com/user-attachments/assets/ee1122ed-7e65-436b-b8dd-d2fd2740c950" />
