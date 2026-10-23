@@ -10,6 +10,7 @@
 # Notificar a drones suscritos cuando no se cumple la condicion de vuelo
 <img width="668" height="437" alt="image" src="https://github.com/user-attachments/assets/3cf13cd0-64ce-4233-880d-96e39f89a7f7" />
 <img width="672" height="478" alt="image" src="https://github.com/user-attachments/assets/27275a4e-dbc8-497e-978c-60fd421682f3" />
+
 # Notificar a drones suscritos cuando se cumple la condicion de vuelo
 <img width="673" height="421" alt="image" src="https://github.com/user-attachments/assets/584c9d40-328f-4f2a-a4a3-e41d1a32cef1" />
 
