@@ -11,9 +11,15 @@
 <img width="600" height="200" alt="image" src="https://github.com/user-attachments/assets/129342d7-edc9-4dba-a68e-2a052a8c506c" />
 
 # Patron Command
-## Dron Seleccionado
+## Dron seleccionado
 
 <img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/03f2f4df-893c-4597-8c16-5850d535cb9b" />
+
+## Tareas seleccionadas y se ejecuta la tarea
+<img width="600" height="200" alt="image" src="https://github.com/user-attachments/assets/e8a8330e-93e3-4a69-9690-9c9b8e904b39" />
+<img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/6f42a9d4-c44c-4266-bd18-0625cf734763" />
+
+
 
 
 
