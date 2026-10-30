@@ -6,4 +6,4 @@ Abrir la imagen en otra ventana para mayor legibilidad
 
 ## Diagrama de Arquitectura
 
-<img width="1000" height="500" alt="Drones_ Arquitectura Hexagonal (con clima)" src="https://github.com/user-attachments/assets/ee1122ed-7e65-436b-b8dd-d2fd2740c950" />
+<img width="1000" height="500" alt="Drones_ Arquitectura)" src="https://github.com/user-attachments/assets/3aa69749-8982-4fd7-a222-64eeb5eba579" />
