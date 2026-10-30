@@ -1,5 +1,6 @@
 # Prueba
-<img width="690" height="868" alt="image" src="https://github.com/user-attachments/assets/fa9690cd-1fb3-4fbc-86e9-79915a9f197a" />
+<img width="706" height="1376" alt="image" src="https://github.com/user-attachments/assets/b9f3346e-72dd-400e-93c9-ec36f9f2b5ef" />
+
 
 # Suscripcion
 <img width="682" height="452" alt="image" src="https://github.com/user-attachments/assets/17c6f0d0-c5a3-471b-8869-4c52f50e07de" />
