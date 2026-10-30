@@ -2,8 +2,13 @@
 <img width="706" height="1376" alt="image" src="https://github.com/user-attachments/assets/b9f3346e-72dd-400e-93c9-ec36f9f2b5ef" />
 
 
-# Suscripcion
-<img width="682" height="452" alt="image" src="https://github.com/user-attachments/assets/17c6f0d0-c5a3-471b-8869-4c52f50e07de" />
+# Patron Strategy
+## Dron Seleccionado y json cargado
+<img width="600" height="200" alt="image" src="https://github.com/user-attachments/assets/b7502229-8b28-4e93-8e67-4e99e73d9870" />
+## Se selecciona estretegia
+<img width="600" height="200" alt="image" src="https://github.com/user-attachments/assets/b0914b91-437f-4773-a3f5-66ff90e5bed9" />
+
+
 
 # Desuscribir
 <img width="681" height="798" alt="image" src="https://github.com/user-attachments/assets/43d301d7-73cd-49a8-bcc3-e6ca8c0d6900" />
