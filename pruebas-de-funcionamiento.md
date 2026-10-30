@@ -1,5 +1,5 @@
 # Prueba
-<img width="700" height="800" alt="image" src="https://github.com/user-attachments/assets/b9f3346e-72dd-400e-93c9-ec36f9f2b5ef" />
+<img width="400" height="800" alt="image" src="https://github.com/user-attachments/assets/b9f3346e-72dd-400e-93c9-ec36f9f2b5ef" />
 
 
 # Patron Strategy
