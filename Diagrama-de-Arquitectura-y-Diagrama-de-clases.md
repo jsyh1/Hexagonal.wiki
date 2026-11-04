@@ -1,8 +1,8 @@
 Abrir la imagen en otra ventana para mayor legibilidad
 
 ## Diagrama de clases
-<img width="1000" height="800" alt="Diagrama de clases" src="https://github.com/user-attachments/assets/15b3b486-6fbc-4913-add6-0864dc2dc7cb" />
 
+<img width="1000" height="800" alt="DriagramaClase" src="https://github.com/user-attachments/assets/df13664e-3f46-47d5-b8a3-6251b40737ab" />
 
 ## Diagrama de Arquitectura
 
