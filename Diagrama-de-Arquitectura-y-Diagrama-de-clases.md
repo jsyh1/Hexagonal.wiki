@@ -2,7 +2,8 @@ Abrir la imagen en otra ventana para mayor legibilidad
 
 ## Diagrama de clases
 
-<img width="1000" height="800" alt="DriagramaClase" src="https://github.com/user-attachments/assets/df13664e-3f46-47d5-b8a3-6251b40737ab" />
+<img width="2101" height="1738" alt="diagrama_drones_unificado drawio (1)" src="https://github.com/user-attachments/assets/c2555a27-7059-41a9-9f9b-1d041fcec5c7" />
+
 
 ## Diagrama de Arquitectura
 
