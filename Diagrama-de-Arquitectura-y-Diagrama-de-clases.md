@@ -7,4 +7,4 @@ Abrir la imagen en otra ventana para mayor legibilidad
 
 ## Diagrama de Arquitectura
 
-<img width="1000" height="500" alt="Drones_ Arquitectura)" src="https://github.com/user-attachments/assets/3aa69749-8982-4fd7-a222-64eeb5eba579" />
+<img width="1000" height="500" alt="Drones_ Arquitectura" src="https://github.com/user-attachments/assets/2683c3a7-ed35-48f2-ac96-a14e0fd7d7f3" />
