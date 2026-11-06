@@ -1,23 +1,21 @@
-# Prueba
-<img width="400" height="800" alt="image" src="https://github.com/user-attachments/assets/b9f3346e-72dd-400e-93c9-ec36f9f2b5ef" />
+# Patron State
+## Dron Seleccionado
+<img width="600" height="200" alt="image" src="https://github.com/user-attachments/assets/6e85a90c-16af-4a3c-b7f4-3a7056092377" />
+
+## Se selecciona estado valido
+<img width="600" height="200" alt="image" src="https://github.com/user-attachments/assets/73e9cb5f-9d8c-47bc-a589-02ac20ed2a21" />
+<img width="600" height="200" alt="image" src="https://github.com/user-attachments/assets/08ac5101-deeb-42e0-b2f3-3b5e6f0f0243" />
+
+## Se selecciona estado no valido
+<img width="600" height="200" alt="image" src="https://github.com/user-attachments/assets/3eb33d8b-59f1-4b8a-80b7-93639f96f881" />
 
 
-# Patron Strategy
-## Dron Seleccionado y json cargado
-<img width="600" height="200" alt="image" src="https://github.com/user-attachments/assets/b7502229-8b28-4e93-8e67-4e99e73d9870" />
 
-## Se selecciona estretegia
-<img width="600" height="200" alt="image" src="https://github.com/user-attachments/assets/b0914b91-437f-4773-a3f5-66ff90e5bed9" />
-<img width="600" height="200" alt="image" src="https://github.com/user-attachments/assets/129342d7-edc9-4dba-a68e-2a052a8c506c" />
+# Patron Mediator
+## Dron seleccionado e inicia la mision
+<img width="600" height="200" alt="image" src="https://github.com/user-attachments/assets/d330b71c-cea6-4591-a809-6958d9a69d18" />
+<img width="600" height="200" alt="image" src="https://github.com/user-attachments/assets/2ef1e2c4-201d-4f57-a090-5b6b437acdbd" />
 
-# Patron Command
-## Dron seleccionado
-
-<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/03f2f4df-893c-4597-8c16-5850d535cb9b" />
-
-## Tareas seleccionadas y se ejecuta la tarea
-<img width="600" height="200" alt="image" src="https://github.com/user-attachments/assets/e8a8330e-93e3-4a69-9690-9c9b8e904b39" />
-<img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/6f42a9d4-c44c-4266-bd18-0625cf734763" />
 
 
 
