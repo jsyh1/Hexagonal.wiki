@@ -14,7 +14,7 @@
 # Patron Mediator
 ## Dron seleccionado e inicia la mision
 <img width="600" height="200" alt="image" src="https://github.com/user-attachments/assets/d330b71c-cea6-4591-a809-6958d9a69d18" />
-<img width="600" height="200" alt="image" src="https://github.com/user-attachments/assets/2ef1e2c4-201d-4f57-a090-5b6b437acdbd" />
+<img width="600" height="100" alt="image" src="https://github.com/user-attachments/assets/2ef1e2c4-201d-4f57-a090-5b6b437acdbd" />
 
 
 
